@@ -9,7 +9,19 @@
     "geom:bbox":"14.6,-2.32528,14.6,-2.32528",
     "geom:latitude":-2.32528,
     "geom:longitude":14.6,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Lekana",
+    "gn:country_code":"CG",
+    "gn:dem":803,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2258575,
+    "gn:latitude":-2.32528,
+    "gn:longitude":14.6,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"L\u00e9kana",
     "gn:population":5828,
+    "gn:timezone":"Africa/Brazzaville",
     "iso:country":"CG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092013609 (L\u00e9kana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2258575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2258575"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895013483,
-    "wof:lastmodified":1795735248,
+    "wof:lastmodified":1795932414,
     "wof:name":"L\u00e9kana",
     "wof:parent_id":1092013609,
     "wof:placetype":"locality",

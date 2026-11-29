@@ -9,6 +9,18 @@
     "geom:bbox":"13.81139,-4.39056,13.81139,-4.39056",
     "geom:latitude":-4.39056,
     "geom:longitude":13.81139,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Mfouati",
+    "gn:country_code":"CG",
+    "gn:dem":350,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2257260,
+    "gn:latitude":-4.39056,
+    "gn:longitude":13.81139,
+    "gn:modification_date":"2012-02-01",
+    "gn:name":"Mfouati",
+    "gn:timezone":"Africa/Brazzaville",
     "iso:country":"CG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092012477 (Mfouati), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2257260: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2257260"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895013481,
-    "wof:lastmodified":1795735248,
+    "wof:lastmodified":1795932414,
     "wof:name":"Mfouati",
     "wof:parent_id":1092012477,
     "wof:placetype":"locality",

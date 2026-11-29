@@ -9,6 +9,18 @@
     "geom:bbox":"14.70278,0.41861,14.70278,0.41861",
     "geom:latitude":0.41861,
     "geom:longitude":14.70278,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Mbomo",
+    "gn:country_code":"CG",
+    "gn:dem":525,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2257364,
+    "gn:latitude":0.41861,
+    "gn:longitude":14.70278,
+    "gn:modification_date":"2009-04-06",
+    "gn:name":"Mbomo",
+    "gn:timezone":"Africa/Brazzaville",
     "iso:country":"CG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092012673 (Mbomo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2257364: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2257364"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895013482,
-    "wof:lastmodified":1795735248,
+    "wof:lastmodified":1795932414,
     "wof:name":"Mbomo",
     "wof:parent_id":1092012673,
     "wof:placetype":"locality",
